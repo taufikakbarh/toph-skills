@@ -1,7 +1,7 @@
 # toph-skills
 
 My personal development pack. The way I work, encoded so I don't re-explain it
-every session — across MD Now, Tepat, Cruo, and Android.
+every session — across my projects, web and Android.
 
 Organized into two tracks plus a shared core, because starting a project and
 jumping into a running one are different jobs.

@@ -53,9 +53,9 @@ already-structured codebase.
 structure, conventions, data model, how to run and test, and where the change
 lands. Builds a `CONTEXT.md` glossary if none exists.
 
-**Why.** Most of your paid work is inside running codebases (MD Now's two React
-apps + CMS, client projects like Prodige). Changing code you don't understand
-is how bugs and wrong turns happen. This forces orientation first.
+**Why.** Most of my paid work is inside running codebases — existing apps, CMS
+platforms, and client projects. Changing code you don't understand is how bugs
+and wrong turns happen. This forces orientation first.
 
 **Based on.** mattpocock's `grill-with-docs` (build a shared vocabulary) and
 addy's `context-engineering`, plus the code-intelligence idea behind

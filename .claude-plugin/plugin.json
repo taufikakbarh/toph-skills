@@ -1,0 +1,8 @@
+{
+  "name": "toph-skills",
+  "version": "1.0.0",
+  "description": "Taufik's personal development pack — PRD-first discipline, stack defaults, Supabase guardrails, TDD, UI polish, and session handoff.",
+  "author": "Taufik Akbar Hidayat",
+  "homepage": "https://workwithtoph.xyz",
+  "skills": "./skills"
+}

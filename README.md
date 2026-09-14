@@ -1,7 +1,7 @@
 # toph-skills
 
-My personal development pack. The way I work, encoded so I don't re-explain it
-every session — across my projects, web and Android.
+A development skill pack for AI coding agents. It encodes engineering discipline
+so you don't re-explain it every session.
 
 Organized into two tracks plus a shared core, because starting a project and
 jumping into a running one are different jobs.
@@ -11,14 +11,14 @@ jumping into a running one are different jobs.
 | Skill | Fires when | Does |
 |---|---|---|
 | **prd-first** | Starting any build | Produces a lightweight PRD (Problem / Goal / Key Features / Out of Scope) and gets sign-off before code. |
-| **stack-scaffold** | Scaffolding a new project | Applies my defaults: Next.js + Tailwind + shadcn + Supabase; Kotlin + Compose for Android. |
+| **stack-scaffold** | Scaffolding a new project | Applies the default stack and UI conventions: Next.js + Tailwind + shadcn/ui + Supabase. |
 
 ## Running project — jumping in
 
 | Skill | Fires when | Does |
 |---|---|---|
 | **orient** | Opening an existing/unfamiliar repo | Maps the codebase read-only before any edit: entry points, structure, conventions, data model, how to run/test. |
-| **match-conventions** | Editing existing code | Makes new code follow the project's own patterns, not my defaults. Overrides stack-scaffold. |
+| **match-conventions** | Editing existing code | Makes new code follow the project's own patterns, not the pack's defaults. Overrides stack-scaffold. |
 
 ## Shared — both tracks
 
@@ -63,3 +63,9 @@ skills/
 
 Skills are discovered recursively, so the folders are organization only — they
 don't affect how skills load. See RATIONALE.md for why each skill exists.
+
+## Making it yours
+
+Each `SKILL.md`'s **description** decides when it fires — edit that to tune
+triggering, edit the body to change behaviour. Keep the global set lean; push
+project-specific skills to a repo's own `.claude/skills/` instead of here.

@@ -23,7 +23,7 @@ Work out and note:
 - **Structure** — the folder layout and what lives where. Where do features,
   shared UI, data access, and config sit?
 - **Stack & conventions** — framework, language, libraries, naming patterns,
-  state approach. What does *this* project do, regardless of your defaults?
+  state approach. What does *this* project do, regardless of the defaults you'd pick?
 - **Data model** — the schema, the key tables/entities, how data is fetched
   and mutated. For Supabase, note the RLS/tenant model.
 - **How to run & test** — the dev command, the test command, the lint command.

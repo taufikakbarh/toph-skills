@@ -2,8 +2,8 @@
 name: tdd-slice
 description: >
   Use this skill when implementing a feature or fixing a bug in a codebase
-  that has (or should have) tests — especially in Toph's Next.js/TypeScript
-  and Kotlin projects. Drives thin vertical slices with a red-green-refactor
+  that has (or should have) tests — especially in Next.js/TypeScript
+  projects. Drives thin vertical slices with a red-green-refactor
   loop and one commit per slice. Reach for it when writing non-trivial logic,
   not for pure config, copy, or throwaway prototypes.
 ---
@@ -31,12 +31,10 @@ Repeat until the feature is done. Never take on a slice too big to hold.
   can't follow.
 - One reason to fail per test.
 
-## Tooling (Toph's stacks)
+## Tooling
 
-- **Web:** Vitest or Jest + Testing Library. For DB-touching logic, test the
-  RLS boundary too (see `supabase-guardrails`).
-- **Android:** JUnit + Compose UI tests; ViewModels are unit-testable by
-  design — keep logic out of composables.
+- Vitest or Jest + Testing Library. For DB-touching logic, test the RLS
+  boundary too (see `supabase-guardrails`).
 
 ## When NOT to TDD
 

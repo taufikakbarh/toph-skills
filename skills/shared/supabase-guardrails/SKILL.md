@@ -1,7 +1,7 @@
 ---
 name: supabase-guardrails
 description: >
-  Use this skill whenever working with Supabase in Toph's projects — writing
+  Use this skill whenever working with Supabase — writing
   or reviewing RLS policies, database schema/migrations, server actions or
   API routes that touch the database, auth, or anything multi-tenant.
   Triggers on mentions of Supabase, RLS, row-level security, service role,

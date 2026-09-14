@@ -10,7 +10,7 @@ description: >
 
 # Match Conventions
 
-In a running project, the codebase's existing patterns beat your defaults.
+In a running project, the codebase's existing patterns beat your own defaults.
 Consistency with what's there matters more than what you'd have chosen. New
 code should be indistinguishable from the code around it.
 
